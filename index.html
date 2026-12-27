@@ -1621,17 +1621,26 @@ html,body,h1,h2,h3,h4,h5,h6,p,div,span,a,strong,em,b,li,button,input,label,.htag
 </div>
 
 <style>
-.label-section{background:var(--paper);padding:38px 24px 10px;}
 .label-box{max-width:480px;margin:0 auto;border:1px solid rgba(122,90,56,0.28);border-radius:12px;padding:20px 22px;background:var(--paper-w);}
 .label-title{font-weight:700;color:var(--ink);font-size:15px;letter-spacing:3px;text-align:center;margin-bottom:14px;padding-bottom:12px;border-bottom:1px dashed rgba(122,90,56,0.35);}
 .label-dl{display:flex;flex-direction:column;gap:10px;}
 .label-dl>div{display:flex;gap:12px;font-size:13px;line-height:1.75;}
 .label-dl dt{flex:0 0 66px;color:var(--seal);font-weight:700;}
 .label-dl dd{margin:0;color:var(--ink-mid);flex:1;}
+.seller{margin-top:14px;text-align:left;}
+.seller summary{display:flex;align-items:center;justify-content:center;gap:10px;min-height:44px;cursor:pointer;list-style:none;font-size:13px;font-weight:700;letter-spacing:2px;color:rgba(235,214,172,0.9);-webkit-tap-highlight-color:transparent;}
+.seller summary::-webkit-details-marker{display:none;}
+.seller summary::after{content:"";width:7px;height:7px;border-right:2px solid rgba(235,214,172,0.9);border-bottom:2px solid rgba(235,214,172,0.9);transform:translateY(-2px) rotate(45deg);transition:transform .25s ease;opacity:.75;}
+.seller[open] summary::after{transform:translateY(2px) rotate(-135deg);}
+.seller .label-box{margin-top:8px;}
 </style>
-<section class="label-section" id="seller" style="padding-bottom:38px;">
-  <div class="label-box">
-    <div class="label-title">賣家資訊</div>
+<div class="fine">
+  <p class="fine-brand">阿嬤家之味</p>
+  <p class="fine-cr">天母手工厚切排骨 · 溫體現做 · 不另加防腐劑</p>
+  <p class="fine-cr">© 2025 Ama's Taste</p>
+  <details class="seller" id="seller" ontoggle="if(this.open)this.scrollIntoView({behavior:'smooth',block:'start'})">
+    <summary>賣家資訊</summary>
+    <div class="label-box">
     <dl class="label-dl" style="margin:0;">
       <div><dt>品牌</dt><dd>阿嬤家之味</dd></div>
       <div><dt>負責人</dt><dd>謝依伶</dd></div>
@@ -1641,12 +1650,8 @@ html,body,h1,h2,h3,h4,h5,h6,p,div,span,a,strong,em,b,li,button,input,label,.htag
       <div style="color:var(--seal);font-weight:700;margin-bottom:4px;">有問題找誰</div>
       訂單或商品有任何問題，請用 LINE 官方帳號或上面的電話找謝依伶，我們會在 3 天內回覆。<br>如果還是沒有解決，可以撥 1950 消費者服務專線。
     </div>
-  </div>
-</section>
-<div class="fine">
-  <p class="fine-brand">阿嬤家之味</p>
-  <p class="fine-cr">天母手工厚切排骨 · 溫體現做 · 不另加防腐劑</p>
-  <p class="fine-cr">© 2025 Ama's Taste</p>
+    </div>
+  </details>
 </div>
 
 </div>
